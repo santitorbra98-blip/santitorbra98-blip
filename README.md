@@ -22,8 +22,8 @@ qué y qué hay que cambiar cuando alguien se va.
 
 <table>
   <tr>
-    <td width="50%"><img src="img/pandora-inicio.webp" alt="Pandora: resumen de cuentas y últimas acciones"></td>
-    <td width="50%"><img src="img/pandora-empleados.webp" alt="Pandora: lista de empleados con departamento, estado y grupos"></td>
+    <td width="50%"><img src="img/pandora-acceso.webp" alt="Pandora: pantalla de acceso al panel"></td>
+    <td width="50%"><img src="img/pandora-informe.webp" alt="Pandora: informe de quién puede ver o cambiar las contraseñas de cada colección"></td>
   </tr>
 </table>
 
