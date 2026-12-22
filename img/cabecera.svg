@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Santiago Torres · Desarrollador de soluciones web">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b2d"/>
+      <stop offset="1" stop-color="#1f3b57"/>
+    </linearGradient>
+    <pattern id="red" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#fondo)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#red)"/>
+  <g stroke="#f2a65a" stroke-opacity=".55" stroke-width="2" fill="none">
+    <path d="M840 70 L960 40 L1080 110 L1000 200 L880 180 Z"/>
+    <path d="M960 40 L1000 200 M840 70 L1080 110"/>
+  </g>
+  <g fill="#f2a65a">
+    <circle cx="840" cy="70" r="7"/><circle cx="960" cy="40" r="7"/><circle cx="1080" cy="110" r="7"/>
+    <circle cx="1000" cy="200" r="7"/><circle cx="880" cy="180" r="7"/>
+  </g>
+  <text x="64" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Santiago Torres</text>
+  <rect x="64" y="140" width="72" height="5" rx="2.5" fill="#f2a65a"/>
+  <text x="64" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#dbe6f2">Desarrollador de soluciones web</text>
+  <text x="64" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#9fb3c8">Del dato al despliegue: diseño cómo encaja todo y lo llevo hasta que funciona</text>
+</svg>
